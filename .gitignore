@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+data/
+outputs/
+wandb/
+*.pt
+*.pth
+.DS_Store

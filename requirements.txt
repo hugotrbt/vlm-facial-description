@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+datasets
+accelerate
+pillow
+opencv-python
+numpy
+tqdm
+pyyaml
+requests
+scikit-learn
+matplotlib
